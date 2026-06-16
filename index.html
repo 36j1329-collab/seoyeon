@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>강서연 소개</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&family=Pretendard:wght@300;400;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#d8c3a5;
+    background-image:
+    radial-gradient(#c8af8c 15%, transparent 15%);
+    background-size:30px 30px;
+
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:'Pretendard', sans-serif;
+}
+
+.board{
+
+    width:700px;
+
+    background:#d6b98b;
+    border:15px solid #9d7651;
+
+    padding:50px;
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,0.3);
+}
+
+.paper{
+
+    background:white;
+
+    padding:40px;
+
+    transform:rotate(-1deg);
+
+    position:relative;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.2);
+}
+
+.pin{
+
+    width:25px;
+    height:25px;
+
+    background:#1e8d8a;
+
+    border-radius:50%;
+
+    position:absolute;
+
+    top:-10px;
+    left:50%;
+
+    transform:translateX(-50%);
+
+    box-shadow:0 3px 10px rgba(0,0,0,0.3);
+}
+
+h1{
+
+    font-family:'Nanum Pen Script', cursive;
+
+    font-size:65px;
+
+    text-align:center;
+
+    color:#147d7a;
+
+    margin-bottom:10px;
+}
+
+.quote{
+
+    text-align:center;
+
+    font-size:20px;
+
+    color:#555;
+
+    margin-bottom:35px;
+
+    font-style:italic;
+}
+
+.info{
+
+    margin-bottom:25px;
+}
+
+.label{
+
+    color:#1e8d8a;
+
+    font-weight:700;
+
+    font-size:18px;
+
+    margin-bottom:8px;
+}
+
+.content{
+
+    font-size:18px;
+
+    color:#333;
+
+    line-height:1.8;
+}
+
+.special{
+
+    display:inline-block;
+
+    background:#dff7f6;
+
+    color:#147d7a;
+
+    padding:5px 12px;
+
+    border-radius:20px;
+
+    font-weight:bold;
+}
+
+.footer{
+
+    margin-top:35px;
+
+    text-align:right;
+
+    color:#888;
+
+    font-size:14px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="board">
+
+    <div class="paper">
+
+        <div class="pin"></div>
+
+        <h1>강서연</h1>
+
+        <div class="quote">
+            "나는 나, 스스로 존재한다."
+        </div>
+
+        <div class="info">
+            <div class="label">📚 관심 분야</div>
+            <div class="content">
+                소설 읽기
+            </div>
+        </div>
+
+        <div class="info">
+            <div class="label">🎨 잘하는 것</div>
+            <div class="content">
+                그림 그리기
+            </div>
+        </div>
+
+        <div class="info">
+            <div class="label">🌱 앞으로 해보고 싶은 것</div>
+            <div class="content">
+                친구들과 교환독서를 계속하기
+            </div>
+        </div>
+
+        <div class="info">
+            <div class="label">🌊 나의 분위기</div>
+            <div class="content">
+                차분한 사람.
+                <br><br>
+                그리고...
+                <br>
+                <span class="special">
+                가끔 정신적 한계를 초월하는 사람
+                </span>
+            </div>
+        </div>
+
+        <div class="footer">
+            TEAL MOOD · KANG SEOYEON
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
